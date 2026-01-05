@@ -1,0 +1,147 @@
+/* контейнер секции — фон/общие отступы */
+.categories-section {
+  background: #0f0f0f;
+  color: #fff;
+  padding: 70px 0; /* верх/низ секции — по центру страницы */
+}
+
+/* внутренний центрирующий контейнер — отцентрирован по середине страницы,
+   чуть сдвинем вправо с помощью padding-left внутри */
+.categories-inner {
+  max-width: 1180px; /* ширина контента */
+  margin: 0 auto;
+  padding-left: 40px; /* сдвиг вправо относительно центра — увеличь/уменьшай */
+}
+
+/* шапка секции */
+.categories-header {
+  margin-bottom: 28px;
+}
+
+.categories-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+.categories-header p {
+  margin: 0;
+  color: #bdbdbd;
+  max-width: 780px;
+  line-height: 1.6;
+}
+
+/* обёртка слайдера + стрелки */
+.slider-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* стрелки (внешние) — позиционируем относительно center-контейнера,
+   они находятся чуть за краем контента, выглядят как в макете */
+.arrow-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(18, 18, 18, 0.9);
+  border: 1px solid rgba(255,255,255,0.03);
+  color: #fff;
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 20;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.arrow-btn:hover { background: #e50914; color: #fff; transform: scale(1.03); }
+
+/* расположение стрелок относительно контейнера (чуть за край) */
+.arrow-btn.left { left: -28px; }   /* сдвинуть левее */
+.arrow-btn.right { right: -28px; } /* сдвинуть правее */
+
+/* сам горизонтальный слайдер */
+.categories-slider {
+  display: flex;
+  gap: 28px;
+  overflow-x: auto;
+  padding: 6px 16px; /* внутренняя подложка */
+  scroll-behavior: smooth;
+  width: 100%;
+  scrollbar-width: none;
+}
+
+.categories-slider::-webkit-scrollbar { display: none; }
+
+/* карточка категории — фиксированная ширина (в одну линию), увеличена */
+.category-card {
+  width: 260px;           /* увеличенный размер */
+  min-width: 260px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.2));
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 3px 0 rgba(0,0,0,0.35) inset;
+  flex-shrink: 0;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+/* hover — чуть повышаем размер */
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* сетка мини-постеров внутри карточки — 2x2 */
+.category-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  height: 220px;
+}
+
+.category-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  filter: brightness(0.85);
+}
+
+/* footer карточки — название + стрелка */
+.category-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+}
+
+.category-footer span { color: #ddd; font-weight: 600; }
+
+/* внутренняя стрелка у карточки */
+.category-footer .chev {
+  color: #e50914;
+  font-size: 18px;
+  transition: transform .18s;
+}
+.category-card:hover .category-footer .chev {
+  transform: translateX(6px);
+}
+
+/* responsive — на маленьких экранах карточки станут меньше и центрируются */
+@media (max-width: 1024px) {
+  .categories-inner { padding-left: 20px; max-width: 920px; }
+  .arrow-btn.left { left: -18px; }
+  .arrow-btn.right { right: -18px; }
+  .category-card { width: 220px; min-width: 220px; }
+}
+
+@media (max-width: 640px) {
+  .categories-inner { padding-left: 12px; max-width: 600px; }
+  .arrow-btn { display: none; } /* скрываем стрелки на мобильных */
+  .category-card { width: 180px; min-width: 180px; }
+}

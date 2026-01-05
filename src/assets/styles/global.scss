@@ -1,0 +1,36 @@
+/* src/assets/styles/global.scss или где у тебя глобальные стили */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+
+:root {
+  --bg: #0e0e0e;
+  --card-bg: #161616;
+  --muted: #9b9b9b;
+  --accent: #e21b1b; /* красно-коричневый акцент */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.theme-light {
+  background: #f7f7f7;
+  color: #000;
+}
+
+.theme-dark {
+  background: var(--bg);
+  color: #fff;
+}

@@ -1,0 +1,136 @@
+.pricing-section {
+  padding: 100px 120px;
+  color: #fff;
+  text-align: center;
+  background-color: #0d0d0d;
+}
+
+.pricing-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.pricing-header p {
+  font-size: 16px;
+  color: #aaa;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.toggle-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 60px;
+}
+
+.toggle-buttons button {
+  background: transparent;
+  border: 1px solid #333;
+  color: #aaa;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-buttons button.active {
+  background: #ff1e1e;
+  color: #fff;
+  border: none;
+}
+
+.toggle-buttons button:hover {
+  border-color: #ff1e1e;
+  color: #fff;
+}
+
+/* ---- карточки ---- */
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.plan-card {
+  background: linear-gradient(145deg, #111, #181818);
+  border: 1px solid #222;
+  border-radius: 16px;
+  width: 320px;
+  padding: 40px 30px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  border-color: #ff1e1e;
+  box-shadow: 0 0 20px rgba(255, 30, 30, 0.15);
+}
+
+.plan-card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.plan-card p {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.price span {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.price small {
+  color: #aaa;
+}
+
+/* ---- кнопки ---- */
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-dark {
+  background: #111;
+  color: #fff;
+  border: 1px solid #333;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.btn-dark:hover {
+  background: #222;
+  border-color: #555;
+}
+
+.btn-red {
+  background: linear-gradient(90deg, #ff1e1e, #ff4747);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.btn-red:hover {
+  background: linear-gradient(90deg, #ff4747, #ff8c1a);
+  box-shadow: 0 0 15px rgba(255, 70, 50, 0.4);
+}

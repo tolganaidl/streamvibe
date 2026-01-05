@@ -1,0 +1,84 @@
+.movies-page {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.movies-hero {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.7), #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.movies-content {
+  text-align: center;
+  color: #fff;
+  max-width: 700px;
+  padding: 0 20px;
+}
+
+.movies-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.movies-desc {
+  font-size: 1.1rem;
+  color: #cfcfcf;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.movies-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-play {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-play:hover {
+  background-color: #f40612;
+  transform: scale(1.05);
+}
+
+.btn-add {
+  background-color: transparent;
+  color: white;
+  border: 1px solid #e50914;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-add:hover {
+  background-color: #e50914;
+  color: #fff;
+}

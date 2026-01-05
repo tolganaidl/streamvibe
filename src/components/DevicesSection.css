@@ -1,0 +1,110 @@
+.devices {
+  width: 100%;
+  padding: 100px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+}
+
+.devices-header {
+  text-align: center;
+  max-width: 800px;
+  margin-bottom: 60px;
+}
+
+.devices-header h2 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.devices-header p {
+  color: #aaa;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.devices-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  justify-items: center;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.device-card {
+  background: linear-gradient(135deg, #1a1a1a, #2b0c0c);
+  border: 1px solid rgba(255, 0, 0, 0.1);
+  border-radius: 14px;
+  padding: 35px 25px;
+  min-height: 230px;
+  max-width: 350px;
+  text-align: left;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.device-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(255, 0, 0, 0.15), transparent 70%);
+  transition: opacity 0.4s;
+  opacity: 0;
+}
+
+.device-card:hover::before {
+  opacity: 1;
+}
+
+.device-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.25);
+}
+
+.device-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 20px;
+}
+
+.device-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.device-card p {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.device-cta {
+  display: inline-block;
+  color: #ff3333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.device-cta:hover {
+  color: #ff6666;
+}
+
+/* Адаптив */
+@media (max-width: 900px) {
+  .devices-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .devices-grid {
+    grid-template-columns: 1fr;
+  }
+}
